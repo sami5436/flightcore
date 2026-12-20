@@ -13,6 +13,7 @@ add_executable(fc_tests
   core/test_scoped_timer.cpp
   core/test_thread.cpp
   core/test_spsc_queue.cpp
+  core/test_object_pool.cpp
   osal/test_osal.cpp)
 target_link_libraries(fc_tests PRIVATE fc::core GTest::gtest_main)
 fc_set_warnings(fc_tests)
